@@ -1,16 +1,17 @@
-## Hi there 👋
+# Olá! Eu sou o Alex 👋
 
-<!--
-**academicoalex879-lang/academicoalex879-lang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas.
 
-Here are some ideas to get you started:
+💻 Estou iniciando minha jornada no desenvolvimento de software, com foco em desenvolvimento Front-End.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📚 Atualmente estou estudando:
+- HTML e CSS
+- JavaScript
+- React
+- Git e GitHub
+- Lógica de programação
+- Banco de dados
+
+🚀 Este perfil reúne meus estudos, projetos acadêmicos e aplicações desenvolvidas durante meu processo de aprendizagem.
+
+🎯 Meu objetivo é evoluir como desenvolvedor, adquirir experiência prática e construir soluções utilizando tecnologia.
