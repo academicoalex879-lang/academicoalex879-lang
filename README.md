@@ -22,18 +22,26 @@
 
 ## 📂 Projetos em destaque
 
-### 🎮 Pokédex React
+🎮 Pokédex React
+
 Aplicação desenvolvida com React, utilizando a PokéAPI para consultar informações sobre Pokémon.
 
-**Funcionalidades:**
-- Pesquisa de Pokémon por nome ou número.
-- Exibição de informações e imagens.
-- Sistema de coleção.
-- Edição e exclusão de registros.
-- Paginação.
+Funcionalidades:
 
-### 🧮 Calculadora
+Pesquisa de Pokémon por nome ou número.
+
+Exibição de informações e imagens.
+
+Sistema de coleção.
+
+Edição e exclusão de registros.
+
+Paginação.
+
+🧮 Calculadora
+
 Projeto desenvolvido para praticar lógica de programação, manipulação de elementos da página e operações matemáticas.
 
-### 📚 Estudos de programação
+📚 Estudos de programação
+
 Repositório destinado à organização de anotações, exercícios e conteúdos estudados durante minha formação em Análise e Desenvolvimento de Sistemas.
