@@ -23,6 +23,9 @@
 ## 📂 Projetos em destaque
 
 🎮 Pokédex React
+### 🎮 Pokédex React
+
+[🔗 Acessar projeto online](https://pokedex-react-lime.vercel.app/) | [📂 Ver código-fonte](https://github.com/academicoalex879-lang/pokedex-react)
 
 Aplicação desenvolvida com React, utilizando a PokéAPI para consultar informações sobre Pokémon.
 
